@@ -1,7 +1,8 @@
 # [Matador-Beans-bot](https://matador.chat/authorize?client_id=130934630684557312&scope=bot+commands+identify+servers+servers.join+openid&permissions=519276&response_type=code&redirect_uri=https%3A%2F%2Fmatador.chat%2Fi%2FWWYgrAnGdG)
 
-Have beans join your Matador server with the link here ONLY 
-Any other bot link is not Beans and the only official link is here or the official app store in Matador.
+-----**Have beans join your Matador server with the link above or in the official Matador app store**.-----
+
+**Any other bot link is not Beans and the only official link is here or the official app store in Matador.**
 
 Beans: moderation, verification, logging and leveling for Matador.
 
