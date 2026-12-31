@@ -1,4 +1,4 @@
-# [Matador-Beans-bot](https://matador.chat/authorize?client_id=130934630684557312&scope=bot+commands&permissions=1)
+# [Matador-Beans-bot](https://beans.cmd.page/beans)
 
 -----**Have beans join your Matador server with the link above or in the official Matador app store**.-----
 
